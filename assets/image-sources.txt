@@ -1,0 +1,6 @@
+Images illustratives utilisées dans le prototype Home Security (modèles et disponibilités à confirmer) :
+- Caméra dôme produit : https://www.deliled.com/camera-de-surveillance/1337-camera-dome.html
+- Terminal de contrôle d’accès produit : https://portal.equiredes.com/en/shop/ds-k1t344mbfwx-e1o-std-hikvision-terminal-min-moe-wifi-de-reconocimiento-facial-exterior-ip65-hasta-15-mts-en-lectura-73673
+- Téléphone IP produit : https://www.firstshop.co.za/products/yealink-sip-t44u-advanced-gigabit-desktop-ip-phone-1301214-190694
+- Traceur GPS produit : https://www.protrack365gps.com/vehicle-tracker-gps-tracker-real-time-locator.html
+- Photos de la galerie : Unsplash (camera surveillance, réseau informatique, navigation GPS), Royal Citizens Security (lecteur d’accès), i-PRO (centre de supervision), FirstShop (téléphone IP).

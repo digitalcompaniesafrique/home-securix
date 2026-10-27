@@ -1,0 +1,16 @@
+HOME SECURITY — SOURCE DE LA PREMIÈRE INTERFACE
+
+Cette version contient la maquette validée de la boutique : HTML, CSS, JavaScript et images. L’administration de démonstration permet d’ajouter, modifier et supprimer des produits et de gérer la sélection du moment. Les données sont enregistrées dans le stockage local du navigateur utilisé.
+
+Aucune base de données ni installation Node.js n’est nécessaire pour cette version.
+
+Pour afficher le site sur votre ordinateur :
+1. Décompressez l’archive dans un dossier.
+2. Ouvrez un terminal dans le dossier Home_Security_Interface_Source.
+3. Lancez : python -m http.server 8080
+4. Ouvrez http://localhost:8080 dans votre navigateur.
+5. Le bouton bouclier en haut à droite ou le lien « Administration » en bas de page ouvre la gestion du catalogue.
+
+Les produits, photos ajoutées et changements faits depuis l’administration restent dans le navigateur et l’ordinateur utilisés. Ils ne sont pas encore partagés entre appareils. Le catalogue contient des exemples de démonstration pour visualiser les catégories, les images, les promotions et le carrousel.
+
+Pour arrêter le serveur local : revenez au terminal et faites Ctrl+C.
