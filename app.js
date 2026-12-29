@@ -31,7 +31,7 @@ let products = loadProducts();
 let selectedCategory = '';
 let selectedSubcategory = '';
 let cart = JSON.parse(localStorage.getItem('nova-cart') || '[]');
-let contactNumber = '070388982';
+let contactNumber = '0703889182';
 let toastTimer;
 
 const grid = document.getElementById('productGrid');
@@ -261,7 +261,7 @@ function setCartOpen(open) {
 }
 
 async function loadStore() {
-  contactNumber = '070388982';
+  contactNumber = '0703889182';
   products = [...products];
   const phone = document.getElementById('topPhone');
   if (phone) phone.textContent = contactNumber;
