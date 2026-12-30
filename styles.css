@@ -243,3 +243,14 @@ body.shop-page .product-price-row{margin-top:auto}
 
 /* La vignette du switch recadre son grand fond blanc; l’aperçu garde l’image originale. */
 body.shop-page .product-image-trigger.image-wide-product img{object-fit:cover!important;object-position:center!important;padding:0!important}
+
+/* Aperçu des images du catalogue */
+body.shop-page .product-photo{height:auto;display:block;overflow:hidden}
+body.shop-page .product-image-trigger{position:relative;display:grid;grid-template-rows:190px auto;width:100%;height:auto;padding:0;border:0;background:#f6f8fb;cursor:zoom-in}
+body.shop-page .product-photo .product-image-trigger img{width:100%;height:100%;min-height:0;object-fit:contain!important;padding:10px!important}
+body.shop-page .product-image-trigger.image-wide-product img{object-fit:contain!important;padding:10px!important}
+body.shop-page .image-zoom-hint{position:static;transform:none;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:42px;padding:9px 12px;border:0;border-top:1px solid #d6dfeb;border-radius:0;background:#e8eef7;color:#102d58;font-size:15px;font-weight:700;line-height:1.3;box-shadow:none;pointer-events:none}
+.image-zoom-hint svg{width:18px;height:18px;flex:none}
+body.shop-page .product-image-trigger:hover .image-zoom-hint,body.shop-page .product-image-trigger:focus-visible .image-zoom-hint{background:#123665;color:#fff}
+body.shop-page .product-photo .product-badge{pointer-events:none}
+@media(max-width:680px){body.shop-page .product-image-trigger{grid-template-rows:160px auto}}

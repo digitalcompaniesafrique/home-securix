@@ -31,7 +31,7 @@ let products = loadProducts();
 let selectedCategory = '';
 let selectedSubcategory = '';
 let cart = JSON.parse(localStorage.getItem('nova-cart') || '[]');
-let contactNumber = '0703889182';
+let contactNumber = '070388982';
 let toastTimer;
 
 const grid = document.getElementById('productGrid');
@@ -92,7 +92,7 @@ function iconFor(category) {
 function cardMarkup(product) {
   const displayCategory = product.categoryCode === 'SECURITE_ELECTRONIQUE' && product.subcategoryCode === 'CONTROLE_ACCES' ? 'CONTROLE_ACCES' : product.categoryCode;
   const imageClass = product.image === 'assets/switch-poe.webp' ? ' image-wide-product' : '';
-  const image = product.image ? '<button class="product-image-trigger' + imageClass + '" type="button" aria-label="Voir l’image complète de ' + escapeHtml(product.name) + '"><img src="' + escapeHtml(product.image) + '" data-product-id="' + escapeHtml(product.id) + '" data-category="' + escapeHtml(displayCategory) + '" alt="' + escapeHtml(product.name) + '" loading="lazy"></button>' : '<span class="product-placeholder ' + escapeHtml(displayCategory) + '">' + iconFor(displayCategory) + '</span>';
+  const image = product.image ? '<button class="product-image-trigger' + imageClass + '" type="button" aria-label="Voir l’image complète de ' + escapeHtml(product.name) + '"><img src="' + escapeHtml(product.image) + '" data-product-id="' + escapeHtml(product.id) + '" data-category="' + escapeHtml(displayCategory) + '" alt="' + escapeHtml(product.name) + '" loading="lazy"><span class="image-zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6m-3-3v6"/></svg>Voir en grand</span></button>' : '<span class="product-placeholder ' + escapeHtml(displayCategory) + '">' + iconFor(displayCategory) + '</span>';
   const badge = product.featured ? '<span class="product-badge">Sélection</span>' : '';
   return '<article class="product-card" data-product-id="' + escapeHtml(product.id) + '"><div class="product-photo">' + image + badge + '</div><div class="product-body"><span class="product-category">' + escapeHtml(productCategoryName(product)) + '</span><h3>' + escapeHtml(product.name) + '</h3><p class="product-description">' + escapeHtml(product.description || 'Contactez-nous pour en savoir plus sur ce produit.') + '</p><div class="product-price-row"><span class="product-price missing">Se renseigner</span><button class="add-cart" data-add="' + product.id + '" aria-label="Ajouter ' + escapeHtml(product.name) + ' à mes demandes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg><span>Ajouter à mes demandes</span></button></div></div></article>';
 }
@@ -261,7 +261,7 @@ function setCartOpen(open) {
 }
 
 async function loadStore() {
-  contactNumber = '0703889182';
+  contactNumber = '070388982';
   products = [...products];
   const phone = document.getElementById('topPhone');
   if (phone) phone.textContent = contactNumber;

@@ -1,4 +1,4 @@
-const contactPhoneNumber = '0703889182';
+const contactPhoneNumber = '070388982';
 const contactDigits = contactPhoneNumber.replace(/\D/g, '');
 const whatsappNumber = contactDigits.startsWith('225') ? contactDigits : `225${contactDigits}`;
 const contactMessage = 'Bonjour Home Security, je souhaite obtenir des informations sur vos solutions.';
